@@ -1,0 +1,117 @@
+#cv-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 63,5rem;
+    height: 41rem;
+}
+
+#input-section{
+    padding-left: 0.2rem;
+    padding-top: 0.2rem;
+    justify-items: center;
+    align-items: center;
+}
+
+#header-section{
+    display: grid;
+    grid-template-rows: 1fr 3fr;
+    width: 28rem;
+    height: 16rem;
+}
+
+#header-top, #experience-top, #education-top{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.input-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#experience-section, #education-section{
+    display: grid;
+    grid-template-rows: 1fr 3fr;
+    width: 28rem;
+    height: 12rem;
+}
+
+.exp-input, .edu-input{
+    display:flex;
+    justify-content: space-between;
+}
+
+h2{
+    font-size: 1rem;
+}
+
+#cv-preview-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#cv-preview-container{
+    border: 1px solid black;
+}
+
+#title-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#title-container p{
+    margin-top: -0.5rem;
+    margin-bottom: -0.5rem;
+    font-size: 0.8rem;
+}
+
+#contact-information-section{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+#border-line{
+    border-bottom: 1px solid black;
+    width: 90%;
+    margin-left: 1.2rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+#objective-sentence-container, #experience-card, #education-card{
+    margin-left: 1.2rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    width: 28rem;
+}
+
+#experience-card, #education-card{
+    width: 25rem;
+    height: 6rem;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+}
+
+#time, #doc{
+    grid-area: 1 / 2;
+}
+
+#objective-sentence-container p{
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+}
+
+#objective-sentence-container{
+    margin-right: 1.2rem;
+}
