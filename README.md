@@ -1,16 +1,26 @@
-# React + Vite
+🧾 CV Maker (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive CV Maker built with React, allowing users to input their personal, educational, and professional information and preview their CV in real-time.
+This project demonstrates the use of React hooks (useState) for managing form inputs and live updates to the CV preview section.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+✏️ Live input preview: Update CV content instantly as you type.
 
-## React Compiler
+📄 Separate input and preview sections: Easy to see how your information looks in real time.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🧠 useState-based state management: Each field uses a dedicated useState hook to handle changes dynamically.
 
-## Expanding the ESLint configuration
+🏗️ Reusable structure: Easily extendable to include skills, achievements, or project sections.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🎨 Custom styling: Styled using CSS for a clean and professional look.
+
+🧰 Technologies Used
+
+React.js (Functional Components & Hooks)
+
+JavaScript (ES6+)
+
+CSS3 (Custom styling)
+
+Vite / Create React App (for project setup)
